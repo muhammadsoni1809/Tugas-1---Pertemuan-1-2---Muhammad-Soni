@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>NC001_Id_Product_Salah</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ffd9c8b8-4783-4f1b-a7b0-51591d93af54</testCaseGuid>
+</TestCaseEntity>

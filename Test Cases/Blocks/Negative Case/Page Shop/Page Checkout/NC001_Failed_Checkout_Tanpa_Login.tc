@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>NC001_Failed_Checkout_Tanpa_Login</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e5dec984-8b4c-4cb3-b018-eaad489c79de</testCaseGuid>
+</TestCaseEntity>

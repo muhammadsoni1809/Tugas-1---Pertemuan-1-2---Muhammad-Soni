@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>NC002_Failed_Checkout_Tidak_Input_Billing_Details</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2be07f19-4398-4e1e-8bfb-25fb6eb25ebb</testCaseGuid>
+</TestCaseEntity>
